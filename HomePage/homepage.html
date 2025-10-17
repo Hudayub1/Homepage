@@ -1,100 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="styles/desktop.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Rubik+Distressed&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hud's responsive portfolio — finance graduate turned software engineer with projects and contact info." />
+  <title>Hud Ayubi | Portfolio</title>
+  <link rel="stylesheet" href="styles/desktop.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Distressed&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <div class="container">
-        <header>
-            <div id="waves">
-                <picture>
-                    <img class="pic" src="assets/Pic_about.jpg" alt="">
-                </picture>
-                <div id="biography">
-                    <h1>Who Am I?</h1>
-                    <p>
-                        I'm a Finance graduate, Interested in software engineering. <br>
-                        I have a SY0701 certificate and have been learning Fullstack Javascript Path for 10 months
-                    </p>
-                    <img class="icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
-                    <img class="icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" /> 
-                </div>
-            </div>
-        </header>
+  <div class="container">
 
-        <main>
-            <h1>Projects I've Done</h1>
-            <div class="card">
-                <picture></picture>
-                <div class="cardDesc">
-                    <h2></h2>
-                    <div class="icon"></div>
-                    <p></p>
-                </div>
-            </div>
-            <div class="card">
-                <picture></picture>
-                <div class="cardDesc">
-                    <h2></h2>
-                    <div class="icon"></div>
-                    <p></p>
-                </div>
-            </div>
-            <div class="card">
-                <picture></picture>
-                <div class="cardDesc">
-                    <h2></h2>
-                    <div class="icon"></div>
-                    <p></p>
-                </div>
-            </div>
-            <div class="card">
-                <picture></picture>
-                <div class="cardDesc">
-                    <h2></h2>
-                    <div class="icon"></div>
-                    <p></p>
-                </div>
-            </div>
-            <div class="card">
-                <picture></picture>
-                <div class="cardDesc">
-                    <h2></h2>
-                    <div class="icon"></div>
-                    <p></p>
-                </div>
-            </div>
-            <div class="card">
-                <picture></picture>
-                <div class="cardDesc">
-                    <h2></h2>
-                    <div class="icon"></div>
-                    <p></p>
-                </div>
-            </div>
-        </main>
+    <header>
+      <div id="waves">
+        <picture>
+            <source srcset="assets/Pic_about_small.jpg" media="(max-width: 600px)">
+            <source srcset="assets/Pic_about_medium.jpg" media="(max-width: 1024px)">
+            <img class="pic" src="assets/Pic_about.jpg" alt="Portrait of Hud Ayubi">
+        </picture>
+        <div id="biography">
+          <h1>Who Am I?</h1>
+          <p>
+            I'm a Finance graduate interested in Software Engineering. <br>
+            I hold a SY0701 certificate and have been studying Fullstack JavaScript for 10 months.
+          </p>
+          <div class="socials">
+            <img class="icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" />
+            <img class="icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" />
+          </div>
+        </div>
+      </div>
+    </header>
 
-        <footer>
-            <address>
-                <h1>Call Me... (giggles like a schoolgirl)</h1>
-                <a href="">
-                    No 46 <br/>
-                    Jalan Cempaka 26 <br/>
-                    Taman Cempaka <br/>
-                    Ampang 68000
-                </a>
-                <a href="">6011-5970 2312</a>
-                <a href="">hudalayubi@gmail.com</a>
-                <img class="icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
-                <img class="icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" /> 
-            </address>
-        </footer>
-    </div>
+    <main>
+      <h2>Projects I've Done</h2>
+      <div class="cards">
+        <div class="card">
+          <picture>
+            <img src="assets/project1.jpg" alt="Project 1 screenshot" />
+          </picture>
+          <div class="cardDesc">
+            <h3>Project Title</h3>
+            <p>Short description of the project goes here.</p>
+          </div>
+
+        <div class="card">
+          <picture>
+            <img src="assets/project1.jpg" alt="Project 1 screenshot" />
+          </picture>
+          <div class="cardDesc">
+            <h3>Project Title</h3>
+            <p>Short description of the project goes here.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <picture>
+            <img src="assets/project1.jpg" alt="Project 1 screenshot" />
+          </picture>
+          <div class="cardDesc">
+            <h3>Project Title</h3>
+            <p>Short description of the project goes here.</p>
+        </div>
+
+        <div class="card">
+          <picture>
+            <img src="assets/project1.jpg" alt="Project 1 screenshot" />
+          </picture>
+          <div class="cardDesc">
+            <h3>Project Title</h3>
+            <p>Short description of the project goes here.</p>
+        </div>
+
+        <div class="card">
+          <picture>
+            <img src="assets/project1.jpg" alt="Project 1 screenshot" />
+          </picture>
+          <div class="cardDesc">
+            <h3>Project Title</h3>
+            <p>Short description of the project goes here.</p>
+        </div>
+
+        <div class="card">
+          <picture>
+            <img src="assets/project1.jpg" alt="Project 1 screenshot" />
+          </picture>
+          <div class="cardDesc">
+            <h3>Project Title</h3>
+            <p>Short description of the project goes here.</p>
+        </div>
+
+
+        <!-- Repeat for other projects -->
+      </div>
+    </main>
+
+    <footer>
+      <h2>Contact Me</h2>
+      <address>
+        <p>No 46, Jalan Cempaka 26<br>
+        Taman Cempaka, Ampang 68000</p>
+        <a href="tel:+601159702312">+60 11-5970 2312</a><br>
+        <a href="mailto:hudalayubi@gmail.com">hudalayubi@gmail.com</a>
+      </address>
+      <div class="socials">
+        <img class="icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" />
+       <img class="icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" />
+      </div>
+    </footer>
+
+  </div>
 </body>
 </html>
